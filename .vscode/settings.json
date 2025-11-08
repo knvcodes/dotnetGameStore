@@ -1,0 +1,10 @@
+{
+  "dotnet.defaultSolution": "GameStoreApi.sln",
+  "editor.formatOnSave": true,
+  "[csharp]": {
+    "editor.defaultFormatter": "csharpier.csharpier-vscode",
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "always"
+    }
+  }
+}
